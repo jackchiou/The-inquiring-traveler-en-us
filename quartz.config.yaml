@@ -1,12 +1,12 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: 追問的旅人
+  pageTitle: The Inquiring Traveler
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
   analytics:
     provider: plausible
-  locale: zh-TW
+  locale: en-US
   baseUrl: jackchiou.github.io/The-inquiring-traveler
   ignorePatterns:
     - private
