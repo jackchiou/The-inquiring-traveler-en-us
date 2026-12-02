@@ -7,7 +7,7 @@ Some content in Chapter 6 involves private matters, and the author will not publ
 
 This website is the online edition of [[0. The Inquiring Traveler|The Inquiring Traveler]]. Some content involves private matters, and the author will not publish it on the website.
 
-Chinese version check up [The inquiring traveler]()
+Chinese version check up [The inquiring traveler](https://jackchiou.github.io/The-inquiring-traveler/)
 
 The Chinese prompt used to generate the English version:
 將The inquiring traveler en-us資料夾底下所有md檔案的中文內容翻譯成英文，翻譯要求：
