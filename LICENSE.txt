@@ -1,3 +1,5 @@
+Scope: The MIT License below applies to the project's software and source code. It does not apply to original works in `content/` created by jackchiou; those works are reserved as described in `content/著作權與授權.md`. Third-party works remain subject to their own terms.
+
 MIT License
 
 Copyright (c) 2021 jackyzha0

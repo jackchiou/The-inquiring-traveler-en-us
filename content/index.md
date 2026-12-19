@@ -9,6 +9,8 @@ This website is the online edition of [[0. The Inquiring Traveler|The Inquiring 
 
 Chinese version check up [The inquiring traveler](https://jackchiou.github.io/The-inquiring-traveler/)
 
+For the copyright and terms of use regarding original content on this website, please refer to [[Copyright and Licensing]].
+
 The Chinese prompt used to generate the English version:
 將The inquiring traveler en-us資料夾底下所有md檔案的中文內容翻譯成英文，翻譯要求：
 1. 優先忠於原意，而不是字面直譯。
