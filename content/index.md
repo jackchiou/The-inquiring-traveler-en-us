@@ -3,7 +3,9 @@ title: The Inquiring Traveler
 render_with_liquid: " false"
 ---
 
-This website is the online edition of [[0. The Inquiring Traveler|The Inquiring Traveler]]. Some content involves private matters, and the author will not publish it on the website.
+This website is the online edition of [[0. The Inquiring Traveler|The Inquiring Traveler]].
+
+Click on [[0. The Inquiring Traveler|The Inquiring Traveler]] to begin reading the online version of this book. Certain content involving personal privacy is not included on the website.
 
 [Repository](https://github.com/jackchiou/The-inquiring-traveler-en-us)
 
