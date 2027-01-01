@@ -7,8 +7,6 @@ This website is the online edition of [[0. The Inquiring Traveler|The Inquiring 
 
 Click on [[0. The Inquiring Traveler|The Inquiring Traveler]] to begin reading the online version of this book. Certain content involving personal privacy is not included on the website.
 
-[Repository](https://github.com/jackchiou/The-inquiring-traveler-en-us)
-
 Chinese version check up [The inquiring traveler](https://jackchiou.github.io/The-inquiring-traveler/)
 
 For the copyright and terms of use regarding original content on this website, please refer to [[Copyright and Licensing]].
