@@ -1,6 +1,7 @@
 ---
 title: Copyright and Licensing
 ---
+[[0. The Inquiring Traveler|0. The Inquiring Traveler]]
 
 ## Scope
 
